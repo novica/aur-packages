@@ -34,4 +34,4 @@ package() {
 }
 
 sha256sums=('24e8fce6a0afd334944a8982e1f388dab3e208beb33acaecc4a490819918add0')
-sha256sums_x86_64=('452c458f3cf35204cf57e870eadbdef156bcec4c0b54bf75442ab2e36799efd6')
+sha256sums_x86_64=('8572b83605b63cdf8cdf83cd0eea9e13aea98ad36f1d6b882668e0caac6061a5')
