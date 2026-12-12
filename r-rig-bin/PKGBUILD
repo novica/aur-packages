@@ -28,7 +28,7 @@ package() {
     install -Dm644 "LICENSE-${pkgver}" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
 }
 
-sha256sums_x86_64=('757b5b7886b09a8a97f35ab6e71546b68044d323ffbcaa68adcbe818409af156'
+sha256sums_x86_64=('c317e16cf926b853c58bd31debdab854a1e09de3c331d2fb1658e097d5470d67'
                    '6cd5c8d39a38fe457509cb88b5ab333f078c7b05014d27dfebeb69fd4b490db2')
-sha256sums_aarch64=('2b796885bc0398ae7700f8c95847a855e29c359769f31e1993569274316fb508'
+sha256sums_aarch64=('6ef3940e5a81601baff7f7f76a385cb252490143116c82cd7c991d612be91c94'
                     '6cd5c8d39a38fe457509cb88b5ab333f078c7b05014d27dfebeb69fd4b490db2')
